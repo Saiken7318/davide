@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sportify</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Davide's Sportify</h1>
+    <nav>
+      <button onclick="showSection('home')">Home</button>
+      <button onclick="showSection('articles')">Articles</button>
+      <button onclick="showSection('add')">Add Article</button>
+    </nav>
+  </header>
+
+  <section id="home" class="visible">
+    <h2>Welcome to Sportify!</h2>
+    <p>Here you can read and post your own sports articles.</p>
+
+    <div id="preview-container">
+      <h3>Latest Articles</h3>
+      <div id="preview-articles"></div>
+    </div>
+  </section>
+
+  <section id="articles">
+    <h2>All Sports Articles</h2>
+    <div id="article-list"></div>
+    <button class="delete-all" onclick="clearArticles()">Delete All Articles</button>
+  </section>
+
+  <section id="add">
+    <h2>Add a New Article</h2>
+    <form id="articleForm">
+      <input type="text" id="title" placeholder="Title" required><br>
+      <textarea id="content" placeholder="Content" required></textarea><br>
+      <button type="submit">Post Article</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© Davide 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

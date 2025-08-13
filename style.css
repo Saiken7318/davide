@@ -1,0 +1,86 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  background: #6BA3BE;
+}
+
+header {
+  background: #031716;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav button {
+  background: #555;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background: #777;
+}
+
+section {
+  display: none;
+  padding: 20px;
+}
+
+.visible {
+  display: block;
+}
+
+#article-list, #preview-articles {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+article {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+article button {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+button[type="submit"], .delete-all {
+  background: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+#preview-container {
+  margin-top: 40px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #031716;
+  color: white;
+}
